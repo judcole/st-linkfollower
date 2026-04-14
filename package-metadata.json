@@ -1,7 +1,7 @@
 {
     "author": ["judcole"],
     "copyright": "Copyright (c) 2026-present",
-    "description": "A Sublime Text plugin to follow Web and file links",
+    "description": "A Sublime Text editor plugin to follow Web and file links",
     "install_time": 1800000000.5,
     "issues": null,
     "labels": ["utilities"],
