@@ -1,5 +1,5 @@
 [
     { "caption": "-" },
-    { "command": "jc_link_follower_context" },
+    { "command": "link_follower_context" },
     { "caption": "-" }
 ]

@@ -59,7 +59,7 @@ class LinkFollowerClickCommand(sublime_plugin.TextCommand):
         log.info("Handle a Ctrl Right Click")
 
         # Look up the link at the current location
-        self.view.run_command("jc_link_follower_context")
+        self.view.run_command("link_follower_context")
 
 
 class LinkFollowerContextCommand(sublime_plugin.TextCommand):
@@ -197,7 +197,7 @@ class LinkFollowerEventCommand(sublime_plugin.EventListener):
         """Handle a text command"""
         # log.info(command_name + ": " + str(args))
 
-        if command_name == "jc_link_follower_click":
+        if command_name == "link_follower_click":
             # Our command so move the cursor to where the click occurred
             event = args["event"]
             text_position = view.window_to_text((event["x"], event["y"]))

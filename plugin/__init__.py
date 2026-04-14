@@ -1,10 +1,10 @@
-# 2026-04-13    LinkFollower Sublime plugin initialization
+# 2026-04-14    LinkFollower Sublime plugin initialization
 
 from sys import version_info
 
 import sublime
 
-from .about_command import About_jc_linkerCommand
+from .about_command import AboutLinkFollowerCommand
 from .constants import __version__, PACKAGE_NAME
 from .link_commands import (
     LinkFollowerClickCommand,
@@ -16,7 +16,7 @@ from .logger import log
 
 
 __all__ = (
-    "About_jc_linkerCommand",
+    "AboutLinkFollowerCommand",
     "LinkFollowerClickCommand",
     "LinkFollowerContextCommand",
     "LinkFollowerEventCommand",

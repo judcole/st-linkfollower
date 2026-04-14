@@ -38,7 +38,7 @@
                             { "caption": "-" },
                             {
                                 "caption": "About",
-                                "command": "about_jc_linker",
+                                "command": "about_link_follower",
                                 "mnemonic": "A"
                             }
                         ]
