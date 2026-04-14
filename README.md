@@ -1,6 +1,6 @@
 # LinkFollower
 
-A Sublime Text plugin to manage document links and hyperlinks
+A Sublime Text plugin to follow Web and file links.
 
 ## Features
 
@@ -12,9 +12,10 @@ A Sublime Text plugin to manage document links and hyperlinks
   - Raw links to:
     - Web pages that start with `http://` or `https://`.
     - Local files that start with `file://`.
-- Shows right-click context menu to:
+- Right-click on a link shows context menu with:
   - Open Web links in the default browser.
   - Open local files in the Sublime Text editor.
+- Ctrl right-click on a link immediately follows the link.
 - Configuration:
   - Optionally outline all detected links.
   - Optionally add other regular expressions and associated commands.
@@ -30,4 +31,4 @@ A Sublime Text plugin to manage document links and hyperlinks
 
 - Ensure that Package Control accepts the package:
   - Preferences | Package Settings | Package Control | Settings
-    - "installed_packages": [ ... "LinkFollower" ... ]
+    - `"installed_packages": [ ... "LinkFollower" ... ]`

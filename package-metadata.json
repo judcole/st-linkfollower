@@ -1,7 +1,7 @@
 {
     "author": ["judcole"],
     "copyright": "Copyright (c) 2026-present",
-    "description": "A Sublime Text plugin to manage document links and hyperlinks",
+    "description": "A Sublime Text plugin to follow Web and file links",
     "install_time": 1800000000.5,
     "issues": null,
     "labels": ["utilities"],
