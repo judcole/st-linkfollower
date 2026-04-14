@@ -1,0 +1,6 @@
+[
+    {
+        "caption": "LinkFollower: Open a Document or Web Page Link",
+        "command": "link_follower_open"
+    }
+]

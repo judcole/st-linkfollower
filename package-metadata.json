@@ -1,0 +1,16 @@
+{
+    "author": ["judcole"],
+    "copyright": "Copyright (c) 2026-present",
+    "description": "A Sublime Text plugin to manage document links and hyperlinks",
+    "install_time": 1800000000.5,
+    "issues": null,
+    "labels": ["utilities"],
+    "libraries": [],
+    "name": "LinkFollower",
+    "platforms": ["*"],
+    "python_version": "3.8",
+    "release_time": "2020-01-01 00:00:00",
+    "sublime_text": ">=3000",
+    "url": "https://github.com/judcole/st-linkfollower",
+    "version": "0.0.1"
+}

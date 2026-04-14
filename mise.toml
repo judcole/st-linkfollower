@@ -1,0 +1,16 @@
+# 2026-04-12    mise-en-place configuration
+
+[env]
+
+[hooks]
+enter = { task = "enter" }
+
+[tasks.enter]
+run = '''
+ls -alt --color=auto
+echo ''
+mise shell-alias
+echo
+'''
+
+[shell_alias]

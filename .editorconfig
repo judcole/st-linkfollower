@@ -1,0 +1,26 @@
+# 2026-04-12	Editor configuration
+
+# top-most EditorConfig file
+root = true
+
+[*]
+charset = utf-8
+indent_style = space
+insert_final_newline = true
+max_line_length=110
+trim_trailing_whitespace = true
+
+[*.js]
+indent_size = 2
+
+[*.{json,py}]
+indent_size = 4
+
+[Makefile]
+indent_style = tab
+
+[*.{sublime-commands,sublime-keymap,sublime-menu,sublime-mousemap,sublime-settings}]
+indent_size = 4
+
+[*.{toml,yaml,yml}]
+indent_size = 2

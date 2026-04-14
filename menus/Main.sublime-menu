@@ -1,0 +1,50 @@
+[
+    {
+        "caption": "Preferences",
+        "id": "preferences",
+        "mnemonic": "n",
+        "children": [
+            {
+                "caption": "Package Settings",
+                "id": "package-settings",
+                "mnemonic": "P",
+                "children": [
+                    {
+                        "caption": "LinkFollower",
+                        "children": [
+                            {
+                                "args": {
+                                    "base_file": "${packages}/LinkFollower/LinkFollower.sublime-settings",
+                                    "default": "{\n\t$0\n}\n"
+                                },
+                                "caption": "Settings",
+                                "command": "edit_settings"
+                            },
+                            { "caption": "-" },
+                            {
+                                "args": {
+                                    "file": "${packages}/LinkFollower/LinkFollower.sublime-settings"
+                                },
+                                "caption": "Settings – Default",
+                                "command": "open_file"
+                            },
+                            {
+                                "args": {
+                                    "file": "${packages}/User/LinkFollower.sublime-settings"
+                                },
+                                "caption": "Settings – User",
+                                "command": "open_file"
+                            },
+                            { "caption": "-" },
+                            {
+                                "caption": "About",
+                                "command": "about_jc_linker",
+                                "mnemonic": "A"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

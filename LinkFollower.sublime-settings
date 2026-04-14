@@ -1,0 +1,24 @@
+{
+    // Open a file or Web page from a link using Sublime Text Editor
+    "link_definitions": [
+        {
+            "command": "/opt/sublime_text/sublime_text '$1$2'",
+            "name": "local file",
+            "regex": "(?<=[ (<])(file:\\/\\/|[\\.]*\\/|~\\/)(([^\\s\\\">)]+(\\s[^d\\s\\\"])*)+)(?=[ )>])",
+            "style": "comment"
+        },
+        {
+            "command": "/opt/sublime_text/sublime_text '$0.md'",
+            "name": "local .md file",
+            "regex": "(?<=\\[\\[)(([^\\s\\\"\\]\\n]+(\\s[^\\s\\\"\\]\\n])*)+)(?=\\]\\])",
+            "style": "text.html.markdown"
+        },
+        {
+            "link": "$1",
+            "name": "Web Url",
+            "regex": "(?<=[ (<`])(https?://.*)+(?=[ )>`])+",
+            "style": "string"
+        }
+    ],
+    "link_highlight_outline": false
+}
